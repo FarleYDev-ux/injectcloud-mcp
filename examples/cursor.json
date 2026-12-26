@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "injectcloud": {
+      "command": "node",
+      "args": [
+        "/CAMINHO/ABSOLUTO/injectcloud-mcp-1.0.1/mcp/dist/index.js",
+        "--stdio"
+      ],
+      "env": {
+        "INJECTCLOUD_API_URL": "https://injectcloud.space/api",
+        "INJECTCLOUD_API_KEY_FILE": "/CAMINHO/PRIVADO/injectcloud-api-key",
+        "INJECTCLOUD_MCP_CAPABILITIES": "",
+        "INJECTCLOUD_MCP_LANGUAGE": "pt"
+      }
+    }
+  }
+}
