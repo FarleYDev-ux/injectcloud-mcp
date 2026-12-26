@@ -1,0 +1,36 @@
+{
+  "name": "@injectcloud/mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "MCP server for the InjectCloud API: apps, GitHub deploys, files, variables and logs.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "injectcloud-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "token:create": "node dist/token.js",
+    "test:live": "npm run build && node --test test/live/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^24.19.5",
+    "typescript": "6.0.3"
+  }
+}
